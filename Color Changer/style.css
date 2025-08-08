@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+h1{
+    text-align: center;
+    margin-top: 25px;
+    color: #333;
+    font-size: 2.5em;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+    max-width: 600px;
+    margin: 0, auto;
+}
+
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 80px;
+    margin: 20px;
+    border: 1px solid #333;
+}
+
+.button, #gray{
+    background-color: gray;
+}
+.button, #pink{
+    background-color: pink;
+}
+.button, #blue{
+    background-color: rgb(75, 75, 180);
+}
+.button, #yellow{
+    background-color: rgb(176, 209, 29);
+}
+
+.button:hover{
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+p{
+    margin-top: 25px;
+    padding: 25px;
+    text-align: center;
+}
+
+span{
+    font-weight: bold;
+}
